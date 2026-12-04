@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/SSKumar-21/Leetcode/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/SSKumar-21/Leetcode/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/SSKumar-21/Leetcode/tree/master/0844-backspace-string-compare) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SSKumar-21/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2864-maximum-odd-binary-number](https://github.com/SSKumar-21/Leetcode/tree/master/2864-maximum-odd-binary-number) |
 | [3163-string-compression-iii](https://github.com/SSKumar-21/Leetcode/tree/master/3163-string-compression-iii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SSKumar-21/Leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SSKumar-21/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/SSKumar-21/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
