@@ -14,22 +14,18 @@
  * }
  */
 class Solution {
+    int res = Integer.MAX_VALUE ;
+    Integer prev = null;
     public int getMinimumDifference(TreeNode root) {
-        List<Integer> i = new ArrayList<>();
-        listing(root, i);
-
-        int res = Math.abs(i.get(0) - i.get(1));
-        for(int k = 2;k<i.size();k++){
-            res = Math.min( res, Math.abs(i.get(k-1) - i.get(k)) );
-        }
+        absmin(root);
         return res;
     }
 
-    private void listing(TreeNode root,List<Integer> i){
+    private void absmin(TreeNode root){
         if(root == null) return;
-
-        listing(root.left, i);
-        i.add(root.val);
-        listing(root.right, i);
+        absmin(root.left);
+        if (prev != null) res = Math.min(res, root.val - prev);
+        prev = root.val;
+        absmin(root.right);
     }
 }
