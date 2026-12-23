@@ -319,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SSKumar-21/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/SSKumar-21/Leetcode/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
