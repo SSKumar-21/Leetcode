@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/SSKumar-21/Leetcode/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SSKumar-21/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/SSKumar-21/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/SSKumar-21/Leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SSKumar-21/Leetcode/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SSKumar-21/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SSKumar-21/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/SSKumar-21/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SSKumar-21/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/SSKumar-21/Leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/SSKumar-21/Leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SSKumar-21/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/SSKumar-21/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/SSKumar-21/Leetcode/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SSKumar-21/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
